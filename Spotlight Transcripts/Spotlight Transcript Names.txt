@@ -1,4 +1,4 @@
-Farsight Spotlight Livestream Transcripts — index (updated 2026-12-07, Director's revised lists)
+Farsight Spotlight Livestream Transcripts — index (updated 2026-12-08, Director's completed lists)
 
 2025 (20):
   Farsight_Spotlight_August_2025_1_Transcript.txt
@@ -22,7 +22,7 @@ Farsight Spotlight Livestream Transcripts — index (updated 2026-12-07, Directo
   Spotlight_August_2025_1_Transcript.txt
   Spotlight_August_2025_3_Transcript.txt
 
-2026 (46):
+2026 (50):
   Farsight_Spotlight_February_2026_1_Transcript.txt
   Farsight_Spotlight_February_2026_2_TRANSCRIPT.txt
   Farsight_Spotlight_February_2026_3_Transcript.txt
@@ -41,6 +41,7 @@ Farsight Spotlight Livestream Transcripts — index (updated 2026-12-07, Directo
   Spotlight_August_2026_2_Short.txt
   Spotlight_August_2026_4_SHORT.txt
   Spotlight_December_2026_1_SHORT.txt
+  Spotlight_Disclosure_Day_June_2026_2_Transcript.txt
   Spotlight_February_2026_1_Transcript.txt
   Spotlight_February_2026_2_TRANSCRIPT.txt
   Spotlight_January_2026_2_Transcript.txt
@@ -48,9 +49,12 @@ Farsight Spotlight Livestream Transcripts — index (updated 2026-12-07, Directo
   Spotlight_July_2026_2_Ebonique.txt
   Spotlight_July_2026_4.txt
   Spotlight_July_3_Lost_Souls.txt
+  Spotlight_June_2026_1_Transcript.txt
+  Spotlight_June_2026_4_Transcript.txt
   Spotlight_March_2026_1_Transcript.txt
   Spotlight_March_2026_3_Transcript.txt
   Spotlight_March_2026_4_Transcript.txt
+  Spotlight_March_2026_5_Transcript.txt
   Spotlight_May_2026_1_Transcript.txt
   Spotlight_May_2026_2_Transcript.txt
   Spotlight_May_2026_3_Harlequin.txt
